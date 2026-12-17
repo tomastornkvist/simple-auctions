@@ -29,3 +29,6 @@ app.MapAuthEndpoints();
 app.MapAuctionEndpoints();
 app.MapBidEndpoints();
 app.Run();
+
+// Make the class available for endpoint testing when using top-level statements.
+public partial class Program { }
